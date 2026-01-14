@@ -1,2 +1,2 @@
-# kinezio
+# kineziologist-bot
 Oleg_Agafonnikov
